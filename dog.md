@@ -2,5 +2,5 @@
 
 Definition:Its a animal.
 
-Example:I have a cute dog.
+Example:You have a cute dog.
 
